@@ -1,4 +1,17 @@
 # yaml-language-server: $schema=./.github/registry_schema.json
+- title: Text-to-Speech Reader with Claude + OpenAI TTS
+  description: Build a smooth, intelligent TTS pipeline — like Medium or Substack's
+    read-aloud feature. Claude Haiku cleans web text and generates summaries; OpenAI
+    TTS converts to natural-sounding audio. Includes smart chunking for long articles
+    and a companion Chrome extension.
+  path: misc/text_to_speech_reader.ipynb
+  authors:
+  - Anthropic
+  date: '2026-05-13'
+  categories:
+  - Audio
+  - Multimodal
+  - Tools
 - title: Knowledge graph construction with Claude
   description: Build knowledge graphs from unstructured text using Claude for entity
     extraction, relation mining, deduplication, and multi-hop graph querying.

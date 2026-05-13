@@ -1,0 +1,171 @@
+/* ── Floating "Read" button ─────────────────────────────────────────────── */
+
+#tts-read-btn {
+    all: initial;
+    position: fixed;
+    z-index: 2147483647;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 6px 13px;
+    background: #18181b;
+    color: #fff;
+    border: 1px solid rgba(255 255 255 / 0.12);
+    border-radius: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+    box-shadow: 0 4px 16px rgba(0 0 0 / 0.4);
+    transition: background 0.15s, transform 0.1s;
+    user-select: none;
+}
+
+#tts-read-btn:hover {
+    background: #27272a;
+    transform: translateY(-1px);
+}
+
+/* ── Player container ───────────────────────────────────────────────────── */
+
+#tts-player {
+    all: initial;
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 310px;
+    background: #18181b;
+    color: #fff;
+    border: 1px solid rgba(255 255 255 / 0.1);
+    border-radius: 18px;
+    padding: 16px 18px;
+    z-index: 2147483646;
+    box-shadow: 0 8px 40px rgba(0 0 0 / 0.5);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 14px;
+}
+
+/* ── Header ──────────────────────────────────────────────────────────────── */
+
+#tts-player .tts-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+#tts-player .tts-title {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #a78bfa;
+}
+
+#tts-player .tts-close {
+    all: initial;
+    cursor: pointer;
+    color: #71717a;
+    font-family: inherit;
+    font-size: 15px;
+    padding: 2px 6px;
+    border-radius: 6px;
+    transition: color 0.15s, background 0.15s;
+}
+
+#tts-player .tts-close:hover {
+    color: #fff;
+    background: rgba(255 255 255 / 0.08);
+}
+
+/* ── Status ──────────────────────────────────────────────────────────────── */
+
+#tts-player .tts-status {
+    font-size: 12px;
+    color: #a1a1aa;
+    min-height: 18px;
+    margin-bottom: 10px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* ── Progress bar ────────────────────────────────────────────────────────── */
+
+#tts-player .tts-progress-wrap {
+    height: 3px;
+    background: rgba(255 255 255 / 0.1);
+    border-radius: 3px;
+    overflow: hidden;
+    margin-bottom: 14px;
+}
+
+#tts-player .tts-progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #7c3aed, #60a5fa);
+    border-radius: 3px;
+    transition: width 0.35s ease;
+}
+
+/* ── Controls ────────────────────────────────────────────────────────────── */
+
+#tts-player .tts-controls {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+#tts-player .tts-btn {
+    all: initial;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 15px;
+    background: rgba(255 255 255 / 0.07);
+    color: #fff;
+    border-radius: 9px;
+    padding: 7px 10px;
+    transition: background 0.15s;
+    line-height: 1;
+}
+
+#tts-player .tts-btn:hover {
+    background: rgba(255 255 255 / 0.15);
+}
+
+#tts-player .tts-play-btn {
+    background: #7c3aed;
+    padding: 7px 13px;
+    font-size: 17px;
+    border-radius: 10px;
+}
+
+#tts-player .tts-play-btn:hover {
+    background: #6d28d9;
+}
+
+/* ── Speed control ───────────────────────────────────────────────────────── */
+
+#tts-player .tts-speed-wrap {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-left: auto;
+}
+
+#tts-player .tts-speed-label {
+    font-size: 11px;
+    color: #71717a;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+#tts-player #tts-speed {
+    all: initial;
+    font-family: inherit;
+    font-size: 12px;
+    color: #fff;
+    background: rgba(255 255 255 / 0.08);
+    border-radius: 7px;
+    padding: 4px 6px;
+    cursor: pointer;
+}
